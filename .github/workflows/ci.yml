@@ -15,7 +15,7 @@ jobs:
       paths_result: ${{ steps.skip_check.outputs.paths_result }}
     steps:
       - id: skip_check
-        uses: fkirc/skip-duplicate-actions@4c5980e005e0ae8f7d9dff27ae88c605fe4c5ecc # master
+        uses: fkirc/skip-duplicate-actions@68d9818f695f5790eaca026a4c1531c4985ccc4b # master
         with:
           cancel_others: true
           concurrent_skipping: same_content_newer
